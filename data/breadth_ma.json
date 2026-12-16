@@ -1399,7 +1399,7 @@
   },
   {
     "date": "2026-03-13",
-    "above50ma": 774,
+    "above50ma": 775,
     "above200ma": 908,
     "total": 1988
   },
@@ -1981,7 +1981,7 @@
   },
   {
     "date": "2026-07-28",
-    "above50ma": 508,
+    "above50ma": 509,
     "above200ma": 833,
     "total": 1991
   },
@@ -1999,25 +1999,25 @@
   },
   {
     "date": "2026-07-31",
-    "above50ma": 488,
+    "above50ma": 489,
     "above200ma": 798,
     "total": 1991
   },
   {
     "date": "2026-08-03",
-    "above50ma": 513,
+    "above50ma": 514,
     "above200ma": 854,
     "total": 1991
   },
   {
     "date": "2026-08-04",
-    "above50ma": 547,
+    "above50ma": 548,
     "above200ma": 909,
     "total": 1990
   },
   {
     "date": "2026-08-05",
-    "above50ma": 601,
+    "above50ma": 602,
     "above200ma": 954,
     "total": 1990
   },
@@ -2029,25 +2029,25 @@
   },
   {
     "date": "2026-08-07",
-    "above50ma": 666,
+    "above50ma": 667,
     "above200ma": 982,
     "total": 1991
   },
   {
     "date": "2026-08-10",
-    "above50ma": 761,
+    "above50ma": 762,
     "above200ma": 1036,
     "total": 1991
   },
   {
     "date": "2026-08-11",
-    "above50ma": 747,
+    "above50ma": 748,
     "above200ma": 1026,
     "total": 1991
   },
   {
     "date": "2026-08-12",
-    "above50ma": 795,
+    "above50ma": 796,
     "above200ma": 1050,
     "total": 1992
   },
@@ -2071,7 +2071,7 @@
   },
   {
     "date": "2026-08-18",
-    "above50ma": 712,
+    "above50ma": 713,
     "above200ma": 974,
     "total": 1992
   },
@@ -2113,19 +2113,19 @@
   },
   {
     "date": "2026-08-27",
-    "above50ma": 922,
+    "above50ma": 923,
     "above200ma": 1079,
     "total": 1992
   },
   {
     "date": "2026-08-28",
-    "above50ma": 914,
+    "above50ma": 915,
     "above200ma": 1069,
     "total": 1991
   },
   {
     "date": "2026-08-31",
-    "above50ma": 874,
+    "above50ma": 875,
     "above200ma": 1056,
     "total": 1992
   },
@@ -2577,12 +2577,18 @@
     "date": "2026-12-14",
     "above50ma": 250,
     "above200ma": 292,
-    "total": 1991
+    "total": 1994
   },
   {
     "date": "2026-12-15",
-    "above50ma": 249,
-    "above200ma": 291,
-    "total": 1960
+    "above50ma": 232,
+    "above200ma": 268,
+    "total": 1986
+  },
+  {
+    "date": "2026-12-16",
+    "above50ma": 224,
+    "above200ma": 262,
+    "total": 1955
   }
 ]

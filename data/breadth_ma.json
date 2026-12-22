@@ -1105,62 +1105,62 @@
   },
   {
     "date": "2025-12-22",
-    "above50ma": 947,
+    "above50ma": 949,
     "above200ma": 891,
     "total": 1988
   },
   {
     "date": "2025-12-23",
-    "above50ma": 942,
+    "above50ma": 943,
     "above200ma": 886,
     "total": 1988
   },
   {
     "date": "2025-12-24",
-    "above50ma": 919,
-    "above200ma": 882,
+    "above50ma": 920,
+    "above200ma": 881,
     "total": 1989
   },
   {
     "date": "2025-12-26",
     "above50ma": 924,
-    "above200ma": 903,
+    "above200ma": 902,
     "total": 1989
   },
   {
     "date": "2025-12-29",
-    "above50ma": 984,
-    "above200ma": 928,
+    "above50ma": 983,
+    "above200ma": 927,
     "total": 1989
   },
   {
     "date": "2025-12-30",
     "above50ma": 952,
-    "above200ma": 902,
+    "above200ma": 901,
     "total": 1989
   },
   {
     "date": "2025-12-31",
-    "above50ma": 944,
-    "above200ma": 908,
+    "above50ma": 943,
+    "above200ma": 907,
     "total": 1989
   },
   {
     "date": "2026-01-02",
-    "above50ma": 981,
-    "above200ma": 927,
+    "above50ma": 980,
+    "above200ma": 926,
     "total": 1989
   },
   {
     "date": "2026-01-05",
-    "above50ma": 870,
-    "above200ma": 876,
+    "above50ma": 869,
+    "above200ma": 875,
     "total": 1989
   },
   {
     "date": "2026-01-06",
-    "above50ma": 918,
-    "above200ma": 907,
+    "above50ma": 917,
+    "above200ma": 906,
     "total": 1989
   },
   {
@@ -1171,31 +1171,31 @@
   },
   {
     "date": "2026-01-08",
-    "above50ma": 958,
-    "above200ma": 946,
+    "above50ma": 959,
+    "above200ma": 947,
     "total": 1989
   },
   {
     "date": "2026-01-09",
-    "above50ma": 1004,
-    "above200ma": 949,
+    "above50ma": 1005,
+    "above200ma": 950,
     "total": 1989
   },
   {
     "date": "2026-01-12",
-    "above50ma": 1109,
-    "above200ma": 987,
+    "above50ma": 1110,
+    "above200ma": 988,
     "total": 1989
   },
   {
     "date": "2026-01-13",
-    "above50ma": 1074,
-    "above200ma": 987,
+    "above50ma": 1075,
+    "above200ma": 988,
     "total": 1990
   },
   {
     "date": "2026-01-14",
-    "above50ma": 1276,
+    "above50ma": 1277,
     "above200ma": 1085,
     "total": 1990
   },
@@ -1208,284 +1208,284 @@
   {
     "date": "2026-01-16",
     "above50ma": 1296,
-    "above200ma": 1114,
+    "above200ma": 1113,
     "total": 1990
   },
   {
     "date": "2026-01-19",
-    "above50ma": 1318,
-    "above200ma": 1153,
+    "above50ma": 1319,
+    "above200ma": 1154,
     "total": 1990
   },
   {
     "date": "2026-01-20",
-    "above50ma": 1299,
+    "above50ma": 1300,
     "above200ma": 1133,
     "total": 1990
   },
   {
     "date": "2026-01-21",
-    "above50ma": 1208,
-    "above200ma": 1081,
-    "total": 1991
+    "above50ma": 1209,
+    "above200ma": 1082,
+    "total": 1990
   },
   {
     "date": "2026-01-22",
-    "above50ma": 1239,
-    "above200ma": 1107,
-    "total": 1991
+    "above50ma": 1240,
+    "above200ma": 1108,
+    "total": 1990
   },
   {
     "date": "2026-01-23",
-    "above50ma": 1266,
-    "above200ma": 1130,
-    "total": 1991
+    "above50ma": 1267,
+    "above200ma": 1131,
+    "total": 1990
   },
   {
     "date": "2026-01-26",
-    "above50ma": 1308,
-    "above200ma": 1159,
-    "total": 1991
+    "above50ma": 1309,
+    "above200ma": 1160,
+    "total": 1990
   },
   {
     "date": "2026-01-27",
-    "above50ma": 1300,
-    "above200ma": 1149,
-    "total": 1991
+    "above50ma": 1301,
+    "above200ma": 1150,
+    "total": 1990
   },
   {
     "date": "2026-01-28",
-    "above50ma": 1303,
-    "above200ma": 1130,
-    "total": 1991
+    "above50ma": 1304,
+    "above200ma": 1131,
+    "total": 1990
   },
   {
     "date": "2026-01-29",
-    "above50ma": 1193,
+    "above50ma": 1194,
     "above200ma": 1085,
-    "total": 1992
+    "total": 1991
   },
   {
     "date": "2026-01-30",
-    "above50ma": 1007,
+    "above50ma": 1008,
     "above200ma": 1004,
-    "total": 1992
+    "total": 1991
   },
   {
     "date": "2026-02-02",
-    "above50ma": 812,
+    "above50ma": 811,
     "above200ma": 922,
-    "total": 1992
+    "total": 1991
   },
   {
     "date": "2026-02-03",
     "above50ma": 862,
     "above200ma": 945,
-    "total": 1992
+    "total": 1991
   },
   {
     "date": "2026-02-04",
     "above50ma": 992,
     "above200ma": 1009,
-    "total": 1992
+    "total": 1991
   },
   {
     "date": "2026-02-05",
     "above50ma": 916,
     "above200ma": 971,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-02-06",
     "above50ma": 756,
     "above200ma": 900,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-02-09",
     "above50ma": 814,
     "above200ma": 907,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-02-10",
     "above50ma": 833,
     "above200ma": 925,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-02-11",
     "above50ma": 863,
     "above200ma": 933,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-02-23",
     "above50ma": 1096,
     "above200ma": 1027,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-02-24",
-    "above50ma": 1113,
+    "above50ma": 1114,
     "above200ma": 1026,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-02-25",
-    "above50ma": 1103,
+    "above50ma": 1104,
     "above200ma": 1033,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-02-26",
-    "above50ma": 1158,
-    "above200ma": 1062,
-    "total": 1993
+    "above50ma": 1159,
+    "above200ma": 1063,
+    "total": 1992
   },
   {
     "date": "2026-03-02",
-    "above50ma": 1119,
-    "above200ma": 1045,
-    "total": 1993
+    "above50ma": 1120,
+    "above200ma": 1046,
+    "total": 1992
   },
   {
     "date": "2026-03-03",
-    "above50ma": 941,
-    "above200ma": 979,
-    "total": 1993
+    "above50ma": 942,
+    "above200ma": 980,
+    "total": 1992
   },
   {
     "date": "2026-03-04",
-    "above50ma": 618,
-    "above200ma": 826,
-    "total": 1993
+    "above50ma": 619,
+    "above200ma": 827,
+    "total": 1992
   },
   {
     "date": "2026-03-05",
-    "above50ma": 738,
-    "above200ma": 907,
-    "total": 1993
+    "above50ma": 739,
+    "above200ma": 908,
+    "total": 1992
   },
   {
     "date": "2026-03-06",
-    "above50ma": 808,
-    "above200ma": 937,
-    "total": 1993
+    "above50ma": 809,
+    "above200ma": 938,
+    "total": 1992
   },
   {
     "date": "2026-03-09",
-    "above50ma": 522,
-    "above200ma": 773,
-    "total": 1993
+    "above50ma": 523,
+    "above200ma": 774,
+    "total": 1992
   },
   {
     "date": "2026-03-10",
-    "above50ma": 621,
-    "above200ma": 839,
-    "total": 1993
+    "above50ma": 622,
+    "above200ma": 840,
+    "total": 1992
   },
   {
     "date": "2026-03-11",
-    "above50ma": 799,
-    "above200ma": 923,
-    "total": 1993
+    "above50ma": 800,
+    "above200ma": 924,
+    "total": 1992
   },
   {
     "date": "2026-03-12",
-    "above50ma": 764,
-    "above200ma": 922,
-    "total": 1993
+    "above50ma": 765,
+    "above200ma": 923,
+    "total": 1992
   },
   {
     "date": "2026-03-13",
-    "above50ma": 777,
-    "above200ma": 910,
-    "total": 1993
+    "above50ma": 779,
+    "above200ma": 911,
+    "total": 1992
   },
   {
     "date": "2026-03-16",
-    "above50ma": 821,
-    "above200ma": 926,
-    "total": 1993
+    "above50ma": 822,
+    "above200ma": 927,
+    "total": 1992
   },
   {
     "date": "2026-03-17",
     "above50ma": 885,
     "above200ma": 961,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-03-18",
     "above50ma": 916,
     "above200ma": 988,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-03-19",
     "above50ma": 848,
     "above200ma": 942,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-03-20",
     "above50ma": 862,
     "above200ma": 952,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-03-23",
     "above50ma": 728,
     "above200ma": 887,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-03-24",
     "above50ma": 705,
     "above200ma": 886,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-03-25",
     "above50ma": 820,
     "above200ma": 938,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-03-26",
     "above50ma": 792,
     "above200ma": 919,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-03-27",
     "above50ma": 769,
     "above200ma": 930,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-03-30",
     "above50ma": 699,
     "above200ma": 880,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-03-31",
     "above50ma": 559,
     "above200ma": 782,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-01",
     "above50ma": 688,
     "above200ma": 865,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-02",
     "above50ma": 649,
     "above200ma": 828,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-03",
@@ -1503,109 +1503,109 @@
     "date": "2026-04-07",
     "above50ma": 666,
     "above200ma": 836,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-08",
     "above50ma": 804,
     "above200ma": 915,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-09",
     "above50ma": 808,
     "above200ma": 910,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-10",
     "above50ma": 863,
     "above200ma": 940,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-13",
     "above50ma": 921,
     "above200ma": 964,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-14",
     "above50ma": 990,
     "above200ma": 986,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-15",
     "above50ma": 1019,
     "above200ma": 994,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-16",
     "above50ma": 1091,
     "above200ma": 1028,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-17",
     "above50ma": 1115,
     "above200ma": 1040,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-20",
     "above50ma": 1109,
     "above200ma": 1036,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-21",
     "above50ma": 1148,
     "above200ma": 1044,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-22",
     "above50ma": 1185,
     "above200ma": 1075,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-23",
     "above50ma": 1015,
     "above200ma": 998,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-24",
     "above50ma": 972,
     "above200ma": 982,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-27",
     "above50ma": 900,
     "above200ma": 937,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-28",
     "above50ma": 948,
     "above200ma": 956,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-29",
     "above50ma": 964,
     "above200ma": 955,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-04-30",
     "above50ma": 934,
     "above200ma": 946,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-05-01",
@@ -1617,205 +1617,205 @@
     "date": "2026-05-04",
     "above50ma": 976,
     "above200ma": 969,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-05-05",
     "above50ma": 1023,
     "above200ma": 991,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-05-06",
-    "above50ma": 1007,
+    "above50ma": 1006,
     "above200ma": 989,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-05-07",
-    "above50ma": 1057,
+    "above50ma": 1056,
     "above200ma": 1009,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-05-08",
-    "above50ma": 1047,
+    "above50ma": 1046,
     "above200ma": 1005,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-05-11",
-    "above50ma": 1054,
+    "above50ma": 1053,
     "above200ma": 1007,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-05-12",
-    "above50ma": 1014,
+    "above50ma": 1013,
     "above200ma": 992,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-05-13",
-    "above50ma": 987,
+    "above50ma": 986,
     "above200ma": 963,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-05-14",
-    "above50ma": 965,
+    "above50ma": 963,
     "above200ma": 949,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-05-15",
-    "above50ma": 918,
+    "above50ma": 917,
     "above200ma": 932,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-05-18",
-    "above50ma": 919,
+    "above50ma": 918,
     "above200ma": 919,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-05-19",
-    "above50ma": 877,
+    "above50ma": 876,
     "above200ma": 919,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-05-20",
-    "above50ma": 883,
+    "above50ma": 882,
     "above200ma": 919,
-    "total": 1994
-  },
-  {
-    "date": "2026-05-21",
-    "above50ma": 976,
-    "above200ma": 975,
-    "total": 1994
-  },
-  {
-    "date": "2026-05-22",
-    "above50ma": 1030,
-    "above200ma": 1012,
-    "total": 1994
-  },
-  {
-    "date": "2026-05-25",
-    "above50ma": 1063,
-    "above200ma": 1025,
-    "total": 1994
-  },
-  {
-    "date": "2026-05-26",
-    "above50ma": 1050,
-    "above200ma": 1007,
-    "total": 1994
-  },
-  {
-    "date": "2026-05-27",
-    "above50ma": 1005,
-    "above200ma": 998,
-    "total": 1994
-  },
-  {
-    "date": "2026-05-28",
-    "above50ma": 993,
-    "above200ma": 992,
-    "total": 1994
-  },
-  {
-    "date": "2026-05-29",
-    "above50ma": 1070,
-    "above200ma": 1041,
-    "total": 1994
-  },
-  {
-    "date": "2026-06-01",
-    "above50ma": 1186,
-    "above200ma": 1107,
-    "total": 1994
-  },
-  {
-    "date": "2026-06-02",
-    "above50ma": 1207,
-    "above200ma": 1115,
     "total": 1993
   },
   {
+    "date": "2026-05-21",
+    "above50ma": 975,
+    "above200ma": 976,
+    "total": 1993
+  },
+  {
+    "date": "2026-05-22",
+    "above50ma": 1029,
+    "above200ma": 1012,
+    "total": 1993
+  },
+  {
+    "date": "2026-05-25",
+    "above50ma": 1062,
+    "above200ma": 1025,
+    "total": 1993
+  },
+  {
+    "date": "2026-05-26",
+    "above50ma": 1049,
+    "above200ma": 1007,
+    "total": 1993
+  },
+  {
+    "date": "2026-05-27",
+    "above50ma": 1004,
+    "above200ma": 998,
+    "total": 1993
+  },
+  {
+    "date": "2026-05-28",
+    "above50ma": 992,
+    "above200ma": 992,
+    "total": 1993
+  },
+  {
+    "date": "2026-05-29",
+    "above50ma": 1069,
+    "above200ma": 1041,
+    "total": 1993
+  },
+  {
+    "date": "2026-06-01",
+    "above50ma": 1185,
+    "above200ma": 1107,
+    "total": 1993
+  },
+  {
+    "date": "2026-06-02",
+    "above50ma": 1206,
+    "above200ma": 1115,
+    "total": 1992
+  },
+  {
     "date": "2026-06-03",
-    "above50ma": 1356,
+    "above50ma": 1355,
     "above200ma": 1166,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-06-04",
-    "above50ma": 1367,
+    "above50ma": 1366,
     "above200ma": 1180,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-06-05",
-    "above50ma": 1312,
-    "above200ma": 1161,
-    "total": 1994
+    "above50ma": 1311,
+    "above200ma": 1162,
+    "total": 1993
   },
   {
     "date": "2026-06-08",
-    "above50ma": 1035,
-    "above200ma": 1064,
-    "total": 1994
+    "above50ma": 1034,
+    "above200ma": 1065,
+    "total": 1993
   },
   {
     "date": "2026-06-09",
-    "above50ma": 1166,
-    "above200ma": 1107,
-    "total": 1994
+    "above50ma": 1165,
+    "above200ma": 1108,
+    "total": 1993
   },
   {
     "date": "2026-06-10",
-    "above50ma": 1041,
-    "above200ma": 1060,
-    "total": 1994
+    "above50ma": 1040,
+    "above200ma": 1061,
+    "total": 1993
   },
   {
     "date": "2026-06-11",
-    "above50ma": 1020,
-    "above200ma": 1055,
-    "total": 1994
+    "above50ma": 1018,
+    "above200ma": 1056,
+    "total": 1993
   },
   {
     "date": "2026-06-12",
-    "above50ma": 1104,
+    "above50ma": 1102,
     "above200ma": 1098,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-06-15",
-    "above50ma": 1197,
+    "above50ma": 1196,
     "above200ma": 1137,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-06-16",
-    "above50ma": 1114,
+    "above50ma": 1113,
     "above200ma": 1112,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-06-17",
-    "above50ma": 1169,
+    "above50ma": 1168,
     "above200ma": 1131,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-06-18",
-    "above50ma": 1230,
+    "above50ma": 1229,
     "above200ma": 1146,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-06-19",
@@ -1827,85 +1827,85 @@
     "date": "2026-06-22",
     "above50ma": 1240,
     "above200ma": 1153,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-06-23",
     "above50ma": 1134,
     "above200ma": 1121,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-06-24",
     "above50ma": 1150,
     "above200ma": 1138,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-06-25",
     "above50ma": 1113,
     "above200ma": 1125,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-06-26",
-    "above50ma": 848,
-    "above200ma": 1030,
-    "total": 1994
+    "above50ma": 849,
+    "above200ma": 1031,
+    "total": 1993
   },
   {
     "date": "2026-06-29",
-    "above50ma": 930,
+    "above50ma": 931,
     "above200ma": 1063,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-06-30",
     "above50ma": 1064,
     "above200ma": 1116,
-    "total": 1994
-  },
-  {
-    "date": "2026-07-01",
-    "above50ma": 1056,
-    "above200ma": 1115,
-    "total": 1994
-  },
-  {
-    "date": "2026-07-02",
-    "above50ma": 1151,
-    "above200ma": 1151,
     "total": 1993
   },
   {
+    "date": "2026-07-01",
+    "above50ma": 1057,
+    "above200ma": 1116,
+    "total": 1993
+  },
+  {
+    "date": "2026-07-02",
+    "above50ma": 1152,
+    "above200ma": 1152,
+    "total": 1992
+  },
+  {
     "date": "2026-07-03",
-    "above50ma": 1318,
+    "above50ma": 1320,
     "above200ma": 1221,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-07-06",
-    "above50ma": 1338,
+    "above50ma": 1339,
     "above200ma": 1245,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-07-07",
     "above50ma": 1106,
     "above200ma": 1167,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-07-08",
     "above50ma": 1085,
     "above200ma": 1163,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-07-09",
-    "above50ma": 1070,
+    "above50ma": 1071,
     "above200ma": 1160,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-07-10",
@@ -1915,327 +1915,327 @@
   },
   {
     "date": "2026-07-13",
-    "above50ma": 992,
+    "above50ma": 993,
     "above200ma": 1127,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-07-14",
-    "above50ma": 835,
+    "above50ma": 836,
     "above200ma": 1070,
-    "total": 1993
+    "total": 1992
   },
   {
     "date": "2026-07-15",
-    "above50ma": 987,
+    "above50ma": 988,
     "above200ma": 1128,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-07-16",
-    "above50ma": 947,
+    "above50ma": 948,
     "above200ma": 1116,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-07-17",
-    "above50ma": 661,
+    "above50ma": 662,
     "above200ma": 958,
-    "total": 1995
+    "total": 1994
   },
   {
     "date": "2026-07-20",
-    "above50ma": 635,
+    "above50ma": 636,
     "above200ma": 932,
-    "total": 1995
+    "total": 1994
   },
   {
     "date": "2026-07-21",
-    "above50ma": 745,
+    "above50ma": 746,
     "above200ma": 1014,
-    "total": 1995
+    "total": 1994
   },
   {
     "date": "2026-07-22",
-    "above50ma": 764,
+    "above50ma": 765,
     "above200ma": 1020,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-07-23",
-    "above50ma": 756,
+    "above50ma": 757,
     "above200ma": 1006,
-    "total": 1994
+    "total": 1993
   },
   {
     "date": "2026-07-24",
     "above50ma": 693,
     "above200ma": 979,
-    "total": 1996
+    "total": 1995
   },
   {
     "date": "2026-07-27",
-    "above50ma": 671,
-    "above200ma": 975,
-    "total": 1996
+    "above50ma": 670,
+    "above200ma": 974,
+    "total": 1995
   },
   {
     "date": "2026-07-28",
-    "above50ma": 510,
-    "above200ma": 837,
-    "total": 1996
+    "above50ma": 509,
+    "above200ma": 836,
+    "total": 1995
   },
   {
     "date": "2026-07-29",
-    "above50ma": 446,
-    "above200ma": 733,
-    "total": 1995
+    "above50ma": 445,
+    "above200ma": 732,
+    "total": 1994
   },
   {
     "date": "2026-07-30",
-    "above50ma": 384,
-    "above200ma": 655,
-    "total": 1996
+    "above50ma": 383,
+    "above200ma": 654,
+    "total": 1995
   },
   {
     "date": "2026-07-31",
-    "above50ma": 490,
-    "above200ma": 802,
-    "total": 1996
+    "above50ma": 489,
+    "above200ma": 801,
+    "total": 1995
   },
   {
     "date": "2026-08-03",
-    "above50ma": 515,
-    "above200ma": 858,
-    "total": 1996
+    "above50ma": 514,
+    "above200ma": 857,
+    "total": 1995
   },
   {
     "date": "2026-08-04",
-    "above50ma": 549,
-    "above200ma": 913,
-    "total": 1995
+    "above50ma": 548,
+    "above200ma": 912,
+    "total": 1994
   },
   {
     "date": "2026-08-05",
-    "above50ma": 603,
-    "above200ma": 958,
-    "total": 1995
+    "above50ma": 602,
+    "above200ma": 957,
+    "total": 1994
   },
   {
     "date": "2026-08-06",
-    "above50ma": 637,
-    "above200ma": 972,
-    "total": 1995
+    "above50ma": 636,
+    "above200ma": 971,
+    "total": 1994
   },
   {
     "date": "2026-08-07",
-    "above50ma": 669,
-    "above200ma": 986,
-    "total": 1996
+    "above50ma": 668,
+    "above200ma": 985,
+    "total": 1995
   },
   {
     "date": "2026-08-10",
-    "above50ma": 765,
-    "above200ma": 1040,
-    "total": 1996
+    "above50ma": 763,
+    "above200ma": 1039,
+    "total": 1995
   },
   {
     "date": "2026-08-11",
-    "above50ma": 750,
-    "above200ma": 1030,
-    "total": 1996
+    "above50ma": 749,
+    "above200ma": 1029,
+    "total": 1995
   },
   {
     "date": "2026-08-12",
     "above50ma": 798,
-    "above200ma": 1054,
-    "total": 1997
+    "above200ma": 1053,
+    "total": 1996
   },
   {
     "date": "2026-08-13",
     "above50ma": 792,
-    "above200ma": 1041,
-    "total": 1997
+    "above200ma": 1040,
+    "total": 1996
   },
   {
     "date": "2026-08-14",
-    "above50ma": 756,
-    "above200ma": 1012,
-    "total": 1997
+    "above50ma": 755,
+    "above200ma": 1011,
+    "total": 1996
   },
   {
     "date": "2026-08-17",
     "above50ma": 783,
-    "above200ma": 1021,
-    "total": 1997
+    "above200ma": 1020,
+    "total": 1996
   },
   {
     "date": "2026-08-18",
     "above50ma": 715,
-    "above200ma": 978,
-    "total": 1997
+    "above200ma": 977,
+    "total": 1996
   },
   {
     "date": "2026-08-19",
     "above50ma": 677,
-    "above200ma": 980,
-    "total": 1996
+    "above200ma": 979,
+    "total": 1995
   },
   {
     "date": "2026-08-20",
     "above50ma": 773,
-    "above200ma": 1014,
-    "total": 1997
+    "above200ma": 1013,
+    "total": 1996
   },
   {
     "date": "2026-08-21",
     "above50ma": 832,
-    "above200ma": 1041,
-    "total": 1997
+    "above200ma": 1040,
+    "total": 1996
   },
   {
     "date": "2026-08-24",
     "above50ma": 781,
-    "above200ma": 1009,
-    "total": 1997
+    "above200ma": 1008,
+    "total": 1996
   },
   {
     "date": "2026-08-25",
     "above50ma": 780,
-    "above200ma": 1010,
-    "total": 1997
+    "above200ma": 1009,
+    "total": 1996
   },
   {
     "date": "2026-08-26",
     "above50ma": 896,
-    "above200ma": 1056,
-    "total": 1997
+    "above200ma": 1055,
+    "total": 1996
   },
   {
     "date": "2026-08-27",
     "above50ma": 925,
-    "above200ma": 1083,
-    "total": 1997
+    "above200ma": 1082,
+    "total": 1996
   },
   {
     "date": "2026-08-28",
     "above50ma": 918,
-    "above200ma": 1073,
-    "total": 1996
+    "above200ma": 1072,
+    "total": 1995
   },
   {
     "date": "2026-08-31",
     "above50ma": 878,
-    "above200ma": 1060,
-    "total": 1997
+    "above200ma": 1059,
+    "total": 1996
   },
   {
     "date": "2026-09-01",
-    "above50ma": 934,
-    "above200ma": 1067,
-    "total": 1997
+    "above50ma": 935,
+    "above200ma": 1066,
+    "total": 1996
   },
   {
     "date": "2026-09-02",
-    "above50ma": 932,
-    "above200ma": 1049,
-    "total": 1997
+    "above50ma": 933,
+    "above200ma": 1048,
+    "total": 1996
   },
   {
     "date": "2026-09-03",
     "above50ma": 811,
-    "above200ma": 1007,
-    "total": 1998
+    "above200ma": 1006,
+    "total": 1997
   },
   {
     "date": "2026-09-04",
-    "above50ma": 900,
-    "above200ma": 1042,
-    "total": 1998
+    "above50ma": 899,
+    "above200ma": 1041,
+    "total": 1997
   },
   {
     "date": "2026-09-07",
-    "above50ma": 879,
-    "above200ma": 1025,
-    "total": 1999
+    "above50ma": 878,
+    "above200ma": 1024,
+    "total": 1998
   },
   {
     "date": "2026-09-08",
-    "above50ma": 838,
-    "above200ma": 1004,
-    "total": 1999
+    "above50ma": 837,
+    "above200ma": 1003,
+    "total": 1998
   },
   {
     "date": "2026-09-09",
-    "above50ma": 888,
-    "above200ma": 1013,
-    "total": 1999
+    "above50ma": 890,
+    "above200ma": 1012,
+    "total": 1998
   },
   {
     "date": "2026-09-10",
-    "above50ma": 833,
-    "above200ma": 984,
-    "total": 1999
+    "above50ma": 835,
+    "above200ma": 983,
+    "total": 1998
   },
   {
     "date": "2026-09-11",
-    "above50ma": 736,
-    "above200ma": 927,
-    "total": 1999
+    "above50ma": 738,
+    "above200ma": 926,
+    "total": 1998
   },
   {
     "date": "2026-09-14",
-    "above50ma": 711,
+    "above50ma": 713,
     "above200ma": 919,
     "total": 1998
   },
   {
     "date": "2026-09-15",
-    "above50ma": 652,
-    "above200ma": 894,
-    "total": 1999
+    "above50ma": 654,
+    "above200ma": 893,
+    "total": 1998
   },
   {
     "date": "2026-09-16",
-    "above50ma": 754,
-    "above200ma": 934,
-    "total": 1999
+    "above50ma": 756,
+    "above200ma": 933,
+    "total": 1998
   },
   {
     "date": "2026-09-17",
-    "above50ma": 860,
-    "above200ma": 961,
-    "total": 1999
+    "above50ma": 862,
+    "above200ma": 960,
+    "total": 1998
   },
   {
     "date": "2026-09-18",
-    "above50ma": 982,
-    "above200ma": 1012,
-    "total": 1999
+    "above50ma": 983,
+    "above200ma": 1011,
+    "total": 1998
   },
   {
     "date": "2026-09-21",
-    "above50ma": 1028,
+    "above50ma": 1029,
     "above200ma": 1022,
     "total": 1998
   },
   {
     "date": "2026-09-22",
-    "above50ma": 993,
+    "above50ma": 994,
     "above200ma": 1009,
     "total": 1998
   },
   {
     "date": "2026-09-23",
     "above50ma": 992,
-    "above200ma": 1005,
-    "total": 1999
+    "above200ma": 1004,
+    "total": 1998
   },
   {
     "date": "2026-09-24",
-    "above50ma": 1019,
+    "above50ma": 1020,
     "above200ma": 1002,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-09-25",
@@ -2251,51 +2251,51 @@
   },
   {
     "date": "2026-09-29",
-    "above50ma": 995,
-    "above200ma": 996,
-    "total": 1999
+    "above50ma": 996,
+    "above200ma": 995,
+    "total": 1998
   },
   {
     "date": "2026-09-30",
-    "above50ma": 1128,
-    "above200ma": 1052,
-    "total": 1999
+    "above50ma": 1129,
+    "above200ma": 1051,
+    "total": 1998
   },
   {
     "date": "2026-10-01",
-    "above50ma": 1126,
-    "above200ma": 1041,
-    "total": 1999
+    "above50ma": 1125,
+    "above200ma": 1040,
+    "total": 1998
   },
   {
     "date": "2026-10-02",
     "above50ma": 1131,
-    "above200ma": 1053,
-    "total": 1999
+    "above200ma": 1052,
+    "total": 1998
   },
   {
     "date": "2026-10-05",
     "above50ma": 1096,
-    "above200ma": 1037,
-    "total": 1999
+    "above200ma": 1036,
+    "total": 1998
   },
   {
     "date": "2026-10-06",
     "above50ma": 1105,
-    "above200ma": 1035,
-    "total": 1999
+    "above200ma": 1034,
+    "total": 1998
   },
   {
     "date": "2026-10-07",
     "above50ma": 1141,
-    "above200ma": 1053,
-    "total": 1999
+    "above200ma": 1052,
+    "total": 1998
   },
   {
     "date": "2026-10-08",
     "above50ma": 1145,
-    "above200ma": 1051,
-    "total": 1999
+    "above200ma": 1050,
+    "total": 1998
   },
   {
     "date": "2026-10-09",
@@ -2306,60 +2306,60 @@
   {
     "date": "2026-10-12",
     "above50ma": 1147,
-    "above200ma": 1049,
-    "total": 1999
+    "above200ma": 1048,
+    "total": 1998
   },
   {
     "date": "2026-10-13",
     "above50ma": 993,
-    "above200ma": 1021,
-    "total": 1998
+    "above200ma": 1020,
+    "total": 1997
   },
   {
     "date": "2026-10-14",
-    "above50ma": 1078,
+    "above50ma": 1079,
     "above200ma": 1054,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-10-15",
-    "above50ma": 890,
-    "above200ma": 979,
-    "total": 1999
+    "above50ma": 891,
+    "above200ma": 978,
+    "total": 1998
   },
   {
     "date": "2026-10-16",
-    "above50ma": 986,
-    "above200ma": 1009,
-    "total": 1999
+    "above50ma": 987,
+    "above200ma": 1008,
+    "total": 1998
   },
   {
     "date": "2026-10-19",
-    "above50ma": 811,
-    "above200ma": 952,
-    "total": 1999
+    "above50ma": 812,
+    "above200ma": 951,
+    "total": 1998
   },
   {
     "date": "2026-10-20",
-    "above50ma": 734,
-    "above200ma": 925,
-    "total": 1999
+    "above50ma": 735,
+    "above200ma": 924,
+    "total": 1998
   },
   {
     "date": "2026-10-21",
-    "above50ma": 803,
-    "above200ma": 943,
-    "total": 1999
+    "above50ma": 804,
+    "above200ma": 942,
+    "total": 1998
   },
   {
     "date": "2026-10-22",
     "above50ma": 676,
-    "above200ma": 879,
-    "total": 1999
+    "above200ma": 878,
+    "total": 1998
   },
   {
     "date": "2026-10-23",
-    "above50ma": 668,
+    "above50ma": 669,
     "above200ma": 873,
     "total": 1990
   },
@@ -2372,241 +2372,247 @@
   {
     "date": "2026-10-27",
     "above50ma": 689,
-    "above200ma": 874,
-    "total": 1999
+    "above200ma": 873,
+    "total": 1998
   },
   {
     "date": "2026-10-28",
     "above50ma": 796,
-    "above200ma": 918,
-    "total": 1999
+    "above200ma": 917,
+    "total": 1998
   },
   {
     "date": "2026-10-29",
-    "above50ma": 671,
-    "above200ma": 877,
-    "total": 1998
+    "above50ma": 670,
+    "above200ma": 876,
+    "total": 1997
   },
   {
     "date": "2026-10-30",
-    "above50ma": 491,
+    "above50ma": 490,
     "above200ma": 758,
-    "total": 1999
-  },
-  {
-    "date": "2026-11-02",
-    "above50ma": 524,
-    "above200ma": 780,
-    "total": 1999
-  },
-  {
-    "date": "2026-11-03",
-    "above50ma": 343,
-    "above200ma": 641,
-    "total": 1999
-  },
-  {
-    "date": "2026-11-04",
-    "above50ma": 344,
-    "above200ma": 642,
     "total": 1998
   },
   {
+    "date": "2026-11-02",
+    "above50ma": 523,
+    "above200ma": 780,
+    "total": 1998
+  },
+  {
+    "date": "2026-11-03",
+    "above50ma": 342,
+    "above200ma": 641,
+    "total": 1998
+  },
+  {
+    "date": "2026-11-04",
+    "above50ma": 343,
+    "above200ma": 642,
+    "total": 1997
+  },
+  {
     "date": "2026-11-05",
-    "above50ma": 260,
+    "above50ma": 259,
     "above200ma": 535,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-11-06",
     "above50ma": 218,
     "above200ma": 418,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-11-09",
     "above50ma": 257,
     "above200ma": 521,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-11-10",
     "above50ma": 296,
     "above200ma": 531,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-11-11",
     "above50ma": 346,
     "above200ma": 564,
-    "total": 1998
+    "total": 1997
   },
   {
     "date": "2026-11-12",
     "above50ma": 323,
     "above200ma": 521,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-11-13",
-    "above50ma": 389,
+    "above50ma": 388,
     "above200ma": 580,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-11-16",
-    "above50ma": 302,
+    "above50ma": 301,
     "above200ma": 468,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-11-17",
-    "above50ma": 262,
-    "above200ma": 417,
-    "total": 1999
+    "above50ma": 261,
+    "above200ma": 416,
+    "total": 1998
   },
   {
     "date": "2026-11-18",
-    "above50ma": 250,
-    "above200ma": 420,
-    "total": 1999
+    "above50ma": 249,
+    "above200ma": 419,
+    "total": 1998
   },
   {
     "date": "2026-11-19",
-    "above50ma": 160,
-    "above200ma": 315,
-    "total": 1999
+    "above50ma": 159,
+    "above200ma": 314,
+    "total": 1998
   },
   {
     "date": "2026-11-20",
     "above50ma": 83,
-    "above200ma": 209,
-    "total": 1999
+    "above200ma": 208,
+    "total": 1998
   },
   {
     "date": "2026-11-23",
     "above50ma": 81,
-    "above200ma": 215,
-    "total": 1999
+    "above200ma": 214,
+    "total": 1998
   },
   {
     "date": "2026-11-24",
-    "above50ma": 193,
-    "above200ma": 348,
-    "total": 1999
+    "above50ma": 192,
+    "above200ma": 347,
+    "total": 1998
   },
   {
     "date": "2026-11-25",
     "above50ma": 122,
-    "above200ma": 239,
-    "total": 1999
+    "above200ma": 238,
+    "total": 1998
   },
   {
     "date": "2026-11-26",
     "above50ma": 151,
-    "above200ma": 299,
-    "total": 1999
+    "above200ma": 298,
+    "total": 1998
   },
   {
     "date": "2026-11-27",
     "above50ma": 168,
-    "above200ma": 296,
-    "total": 1999
+    "above200ma": 295,
+    "total": 1998
   },
   {
     "date": "2026-11-30",
     "above50ma": 202,
-    "above200ma": 346,
-    "total": 1999
+    "above200ma": 345,
+    "total": 1998
   },
   {
     "date": "2026-12-01",
     "above50ma": 222,
     "above200ma": 381,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-12-02",
-    "above50ma": 219,
-    "above200ma": 352,
-    "total": 1999
+    "above50ma": 218,
+    "above200ma": 351,
+    "total": 1998
   },
   {
     "date": "2026-12-03",
     "above50ma": 271,
     "above200ma": 410,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-12-04",
     "above50ma": 278,
-    "above200ma": 388,
-    "total": 1999
+    "above200ma": 387,
+    "total": 1998
   },
   {
     "date": "2026-12-07",
-    "above50ma": 228,
-    "above200ma": 318,
-    "total": 1999
+    "above50ma": 227,
+    "above200ma": 317,
+    "total": 1998
   },
   {
     "date": "2026-12-08",
-    "above50ma": 257,
-    "above200ma": 349,
-    "total": 1999
+    "above50ma": 256,
+    "above200ma": 348,
+    "total": 1998
   },
   {
     "date": "2026-12-09",
     "above50ma": 261,
     "above200ma": 338,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-12-10",
     "above50ma": 333,
     "above200ma": 381,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-12-11",
     "above50ma": 233,
     "above200ma": 291,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-12-14",
     "above50ma": 250,
     "above200ma": 292,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-12-15",
     "above50ma": 232,
     "above200ma": 268,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-12-16",
     "above50ma": 267,
     "above200ma": 281,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-12-17",
     "above50ma": 341,
     "above200ma": 333,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-12-18",
     "above50ma": 373,
     "above200ma": 338,
-    "total": 1999
+    "total": 1998
   },
   {
     "date": "2026-12-21",
-    "above50ma": 408,
-    "above200ma": 345,
-    "total": 1972
+    "above50ma": 472,
+    "above200ma": 378,
+    "total": 1990
+  },
+  {
+    "date": "2026-12-22",
+    "above50ma": 483,
+    "above200ma": 374,
+    "total": 1952
   }
 ]
